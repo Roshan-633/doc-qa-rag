@@ -1,0 +1,1 @@
+- 2026-12-03 · R0-S1 · repo, venv, gitignore, notes · next: corpus + decisions.
